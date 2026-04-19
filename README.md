@@ -1,5 +1,10 @@
 # CloudWatch Alarms Bulk SNS Topic Assignment
 
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white)
+![AWS CLI](https://img.shields.io/badge/AWS_CLI-FF9900?style=flat&logo=amazonaws&logoColor=white)
+![CloudWatch](https://img.shields.io/badge/CloudWatch-FF4F00?style=flat&logo=amazonaws&logoColor=white)
+![SNS](https://img.shields.io/badge/SNS-FF9900?style=flat&logo=amazonaws&logoColor=white)
+
 ## Overview
 
 This Bash script bulk-updates CloudWatch alarms to add an SNS topic notification action. It is designed for Cloud Operations teams that need to standardize alarm notifications across their infrastructure or migrate alarms to new SNS topics without manual reconfiguration.
